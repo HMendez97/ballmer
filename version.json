@@ -1,0 +1,11 @@
+{
+ "version": "3.8.3",
+ "build": 90,
+ "expires": "Fri Mar 12 07:27:03 UTC 2027",
+ "notes": [
+  "Settings is reorganized: Auto-Book, Shift Alerts and Notifications together at the top; Connected Services, Claude, HomePod and Meta Glasses together below",
+  "Auto-Book is one tap from Settings, and shows whether it's on, paused, or how far your availability goes",
+  "Auto-Book's settings now read in order: What to Book, When, How to Book, Limits, Your Schedule, Practice Mode",
+  "Shift Alerts: what to alert you about, Quiet Hours, and Checking, each in one place. Posting Times is now part of Posting History, and Your Standing lives in Finance"
+ ]
+}
